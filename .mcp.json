@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "joyful-exhale": {
+      "type": "http",
+      "url": "https://joyfulexhale.com/mcp/general"
+    }
+  }
+}

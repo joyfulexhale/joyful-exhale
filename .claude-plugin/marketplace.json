@@ -1,0 +1,18 @@
+{
+  "name": "joyful-exhale",
+  "owner": {
+    "name": "Eric Bradley",
+    "url": "https://joyfulexhale.com/"
+  },
+  "plugins": [
+    {
+      "name": "joyful-exhale",
+      "source": "./",
+      "description": "A free breathing guide by Eric Bradley. You can breathe along on screen, with his recorded voice if you like, and find pages for the moment you are in."
+    }
+  ],
+  "description": "The Joyful Exhale Breathing Guide, a free guide by Eric Bradley to the pages and guided breathing practice at joyfulexhale.com.",
+  "metadata": {
+    "description": "A free breathing guide by Eric Bradley, with a guided breath on screen and pages for the moment you are in."
+  }
+}

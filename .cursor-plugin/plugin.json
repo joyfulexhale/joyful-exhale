@@ -1,0 +1,25 @@
+{
+  "name": "joyful-exhale",
+  "displayName": "Joyful Exhale Breathing Guide",
+  "version": "1.0.0",
+  "description": "A free breathing guide by Eric Bradley, from his book The Joyful Exhale: Breathing Under Pressure. You can breathe along on screen, with his recorded voice if you like, and find pages for the moment you are in.",
+  "author": {
+    "name": "Eric Bradley",
+    "url": "https://joyfulexhale.com/"
+  },
+  "homepage": "https://joyfulexhale.com/",
+  "license": "MIT",
+  "keywords": [
+    "breathing",
+    "breathwork",
+    "guided breathing",
+    "calm",
+    "sleep",
+    "stage fright",
+    "public speaking",
+    "Eric Bradley",
+    "Joyful Exhale"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://joyfulexhale.com/privacy/"
+}
